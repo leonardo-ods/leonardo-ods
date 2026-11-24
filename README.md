@@ -31,6 +31,6 @@ A few things that keep me entertained when I'm not building something:
 
 ### 💭 A little philosophy
 
-Still learning, still experimenting, still shipping (and debugging). I'm forever on the training arc.
+Still learning, still experimenting, still shipping (and debugging). The training arc never ends.
 
 <sub>ゴゴゴゴ... There is always another commit.</sub>
