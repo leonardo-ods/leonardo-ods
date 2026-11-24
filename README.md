@@ -1,4 +1,4 @@
-# Hi, I'm Leonardo Oliveira 👋
+# Hi, I'm Leonardo 👋
 
 **Software Developer · AI & Automation**
 
