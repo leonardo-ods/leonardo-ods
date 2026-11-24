@@ -1,90 +1,36 @@
-# 👋 Olá, eu sou **Leonardo Oliveira**
+# Hi, I'm Leonardo Oliveira 👋
 
-### 🧠 Cientista de Dados em formação | Apaixonado por IA & Estratégia
+**Software Developer · AI & Automation**
 
-Sou baiano, estudante de Ciência de Dados e fascinado por como a Inteligência Artificial pode resolver problemas reais. Quando não estou codando, estou planejando táticas no xadrez ou explorando narrativas profundas em animes e mangás, hobbies que fortalecem meu raciocínio analítico e minha criatividade.
+Brazilian developer who enjoys turning ideas into working software, connecting APIs and making repetitive tasks disappear.
 
----
+I spend a good amount of time exploring AI, building automations, experimenting with new technologies and occasionally wondering why something that worked five minutes ago suddenly doesn't.
 
-## 🚀 Sobre Mim
-
-* 🎓 **Tecnologia em Ciência de Dados — UNINTER (Cursando)**
-  Foco em análise estatística, machine learning, IA e visualização de dados.
-  
-* 📊 Experiência em **gestão administrativa**, unindo visão estratégica + dados.
-  
-* 🤖 Explorando aplicações práticas de **GenAI**, modelos de Machine Learning e soluções de automação.
+🌐 [leooliv.com.br](https://leooliv.com.br) · 📧 contato@leooliv.com.br
 
 ---
 
-## 🛠️ Tech Stack
+### ⚙️ Things I enjoy building
 
-**Linguagens & Ferramentas**
-
-* Python • SQL
-* Machine Learning • IA Generativa
-* Power BI • Excel
-
----
-
-## 📌 Projetos Destaque
-
-### 🔹 IncluIA — Educação Inclusiva
-
-Ferramenta que utiliza IA Generativa para adaptar avaliações para estudantes com Necessidades Educativas Especiais (NEEs). Reduz complexidade linguística mantendo o conteúdo.
-**[🔗 Acessar App](https://incluia.streamlit.app/)** | **[📁 Repositório](https://github.com/leonardo-ods/IncluIA)**
-
-**Stack:** Python • GenAI • Streamlit
-
-### 🔹 Classificação de Tumores com ML
-
-Modelo de classificação (SVM/Random Forest) usando o Wisconsin Breast Cancer Dataset.
-**[📁 Repositório](https://github.com/leonardo-ods/tumor_classification_ml/blob/main/Classificação_de_Tumores_com_Machine_Learning.ipynb)**
-
-**Stack:** Python • Scikit-learn
-
-### 🔹 Consulta Cadastral CNPJ
-
-App simples em Python (Tkinter) que consome API pública para consulta cadastral de empresas.
-**[📁 Repositório](https://github.com/leonardo-ods/consulta-cadastral-CNPJ)**
-
-**Stack:** Python • APIs • Tkinter
-
-### 🔹 Jogo do Número Secreto
-
-Jogo interativo de adivinhação feito em JavaScript.
-**[📁 Repositório](https://github.com/leonardo-ods/jogo-do-numero-secreto)**
-
-**Stack:** JavaScript
+- **Automation:** Making systems talk to each other and people do less repetitive work.
+- **AI:** Exploring practical applications of artificial intelligence.
+- **Software:** Building useful things, solving problems and learning along the way.
+- **Open Source:** Exploring projects, sharing ideas and contributing whenever I can.
 
 ---
 
-## ✨ Estatísticas & Interatividade
+### ♟️ Outside the terminal
 
-<div align="center">
+A few things that keep me entertained when I'm not building something:
 
-### 📊 Estatísticas do GitHub
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=leonardo-ods\&show_icons=true\&theme=tokyonight)
-
-### 🔥 Linguagens Mais Utilizadas
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=leonardo-ods\&layout=compact\&theme=tokyonight)
-
-### 🧩 Snake Game — Contribuições
-
-![snake gif](https://github.com/platane/snk/raw/output/github-contribution-grid-snake.svg)
-
-</div>
+- **Manga:** One Piece, Berserk, Vagabond and other stories that occasionally make me question my emotional stability.
+- **Chess:** Always looking for the best move. Usually finding the second-best one.
+- **Technology:** I enjoy exploring how things work, especially AI and automation.
 
 ---
 
-## 📬 Conecte-se Comigo
+### 💭 A little philosophy
 
-* 🌐 Portfólio: [http://leonardo-ods.github.io/](http://leonardo-ods.github.io/)
-* 💼 LinkedIn: [https://www.linkedin.com/in/leonardo-ods/](https://www.linkedin.com/in/leonardo-ods/)
-* 📧 Email: [leooliv@protonmail.com](mailto:leooliv@protonmail.com)
+Still learning, still experimenting, still shipping (and debugging). I'm forever on the training arc.
 
----
-
-## 💡 "Dados contam histórias, eu só ajudo a narrá-las."
+<sub>ゴゴゴゴ... There is always another commit.</sub>
